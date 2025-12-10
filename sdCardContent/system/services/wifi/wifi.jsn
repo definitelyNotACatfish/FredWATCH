@@ -1,0 +1,23 @@
+{
+    "wifis": [
+        {
+            "name": "Fritz-Box_neu",
+            "password": "XXXXXXX",
+            "ipv6Enabled": false,
+            "ipv4": {
+                "dhcp": false,
+                "ip": "192.168.178.73",
+                "subnetmask": "255.255.255.0",
+                "gateway": "192.168.178.1",
+                "dns1": "192.168.178.35",
+                "dns2": ""
+            },
+            "enterprise": false,
+            "enterpriseId": "",
+            "enterpriseUser": "",
+            "hidden": true
+        }
+    ],
+    "hostname": "FredWATCH",
+    "countryCode": "DE"
+}

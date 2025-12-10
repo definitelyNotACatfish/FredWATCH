@@ -1,0 +1,14 @@
+{
+  "codename": "robotoTouchPadTester",
+  "ttf_path": "\\assets\\Fonts\\Roboto\\Roboto-Bold.ttf",
+  "bin_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoTouchPadTester.bin",
+  "c_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoTouchPadTester.c",
+  "cfg_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoTouchPadTester.fcfg",
+  "size": 16,
+  "bpp": 4,
+  "letters": 0,
+  "ranges": [],
+  "symbols": "X",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

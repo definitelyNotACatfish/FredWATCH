@@ -1,0 +1,5 @@
+{
+    "enabled": true,
+    "maximumChargePercent": 100,
+    "maximumDischargePercent": 15
+}

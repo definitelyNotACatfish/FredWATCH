@@ -1,0 +1,14 @@
+{
+  "codename": "stepcounterAppLabelChart",
+  "ttf_path": "\\assets\\Fonts\\Roboto\\Roboto-Light.ttf",
+  "bin_path": "\\assets\\Fonts\\Roboto\\ui_font_stepcounterAppLabelChart.bin",
+  "c_path": "\\assets\\Fonts\\Roboto\\ui_font_stepcounterAppLabelChart.c",
+  "cfg_path": "\\assets\\Fonts\\Roboto\\ui_font_stepcounterAppLabelChart.fcfg",
+  "size": 12,
+  "bpp": 1,
+  "letters": 0,
+  "ranges": [],
+  "symbols": "1234567890",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

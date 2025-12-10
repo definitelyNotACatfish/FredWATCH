@@ -1,0 +1,16 @@
+{
+  "codename": "robotoDate",
+  "ttf_path": "\\assets\\Fonts\\Roboto\\Roboto-Bold.ttf",
+  "bin_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoDate.bin",
+  "c_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoDate.c",
+  "cfg_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoDate.fcfg",
+  "size": 25,
+  "bpp": 4,
+  "letters": 0,
+  "ranges": [
+    "0x20-0xff"
+  ],
+  "symbols": "",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

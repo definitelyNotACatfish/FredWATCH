@@ -1,0 +1,31 @@
+Location update:
+-------------------------------------
+FrameStart:         BA CE
+Length (LSB first): 38 00
+Class:              0B
+ID:                 01
+Lat (LSB first):    d1 28 fa cf dc 44 39 40
+Lng (LSB first):    69 06 0a 1f 7e 95 5b 40
+Alt (LSB first):    cd cc cc cc cc cc 1a c0
+Tow (LSB first):    00 00 00 00 60 c3 0a 41 
+FreqBias:           00 00 00 00
+pAcc:               00 00 00 00
+tAcc:               00 00 00 00
+fAcc:               00 00 00 00
+Res:                00 00 00 00
+WN:                 cf 08
+TimerSource:        00 
+Flags:              23
+Checksum:           94 6f 69 61
+
+
+Ack
+---------------------------------
+Frame Start:      BA CE
+Lenght LSB first: 04 00
+Class:            05
+ID:               01 
+Class ID:         0B 
+Msg ID:           01 
+Reserved:         00 00 
+Checksum:         0F 01 05 01

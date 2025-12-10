@@ -1,0 +1,16 @@
+{
+  "codename": "robotoBy",
+  "ttf_path": "\\assets\\Fonts\\Roboto\\Roboto-Regular.ttf",
+  "bin_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoBy.bin",
+  "c_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoBy.c",
+  "cfg_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoBy.fcfg",
+  "size": 20,
+  "bpp": 4,
+  "letters": 0,
+  "ranges": [
+    "0x20"
+  ],
+  "symbols": "byFrederik",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

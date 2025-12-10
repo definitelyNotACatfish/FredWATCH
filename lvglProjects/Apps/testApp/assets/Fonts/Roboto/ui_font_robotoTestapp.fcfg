@@ -1,0 +1,14 @@
+{
+  "codename": "robotoTestapp",
+  "ttf_path": "\\assets\\Fonts\\Roboto\\Roboto-Bold.ttf",
+  "bin_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoTestapp.bin",
+  "c_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoTestapp.c",
+  "cfg_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoTestapp.fcfg",
+  "size": 45,
+  "bpp": 4,
+  "letters": 0,
+  "ranges": [],
+  "symbols": "Testapp",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

@@ -1,0 +1,14 @@
+{
+  "codename": "stepcounterAppClose",
+  "ttf_path": "\\assets\\Fonts\\Roboto\\Roboto-Bold.ttf",
+  "bin_path": "\\assets\\Fonts\\Roboto\\ui_font_stepcounterAppClose.bin",
+  "c_path": "\\assets\\Fonts\\Roboto\\ui_font_stepcounterAppClose.c",
+  "cfg_path": "\\assets\\Fonts\\Roboto\\ui_font_stepcounterAppClose.fcfg",
+  "size": 16,
+  "bpp": 1,
+  "letters": 0,
+  "ranges": [],
+  "symbols": "X",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

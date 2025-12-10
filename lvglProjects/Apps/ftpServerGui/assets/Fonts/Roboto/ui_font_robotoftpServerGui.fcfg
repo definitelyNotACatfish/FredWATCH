@@ -1,0 +1,16 @@
+{
+  "codename": "robotoftpServerGui",
+  "ttf_path": "\\assets\\Fonts\\Roboto\\Roboto-Bold.ttf",
+  "bin_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoftpServerGui.bin",
+  "c_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoftpServerGui.c",
+  "cfg_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoftpServerGui.fcfg",
+  "size": 16,
+  "bpp": 4,
+  "letters": 0,
+  "ranges": [
+    "0x20-0x7f"
+  ],
+  "symbols": "",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

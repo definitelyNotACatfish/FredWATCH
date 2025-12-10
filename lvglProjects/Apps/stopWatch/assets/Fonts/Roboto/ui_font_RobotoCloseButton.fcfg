@@ -1,0 +1,14 @@
+{
+  "codename": "RobotoCloseButton",
+  "ttf_path": "\\assets\\Fonts\\Roboto\\Roboto-Black.ttf",
+  "bin_path": "\\assets\\Fonts\\Roboto\\ui_font_RobotoCloseButton.bin",
+  "c_path": "\\assets\\Fonts\\Roboto\\ui_font_RobotoCloseButton.c",
+  "cfg_path": "\\assets\\Fonts\\Roboto\\ui_font_RobotoCloseButton.fcfg",
+  "size": 19,
+  "bpp": 4,
+  "letters": 0,
+  "ranges": [],
+  "symbols": "X",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

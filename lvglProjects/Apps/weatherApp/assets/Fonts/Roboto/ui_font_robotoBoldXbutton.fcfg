@@ -1,0 +1,16 @@
+{
+  "codename": "robotoBoldXbutton",
+  "ttf_path": "\\assets\\Fonts\\Roboto\\Roboto-Bold.ttf",
+  "bin_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoBoldXbutton.bin",
+  "c_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoBoldXbutton.c",
+  "cfg_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoBoldXbutton.fcfg",
+  "size": 19,
+  "bpp": 4,
+  "letters": 0,
+  "ranges": [
+    "0x00"
+  ],
+  "symbols": "X",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

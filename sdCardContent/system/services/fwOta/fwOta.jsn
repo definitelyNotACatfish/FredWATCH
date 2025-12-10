@@ -1,0 +1,5 @@
+{
+    "password": "fredward",
+    "port": 3232,
+    "autoRebootOnSuccess": true
+}

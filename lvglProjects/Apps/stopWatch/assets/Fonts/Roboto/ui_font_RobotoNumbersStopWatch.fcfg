@@ -1,0 +1,14 @@
+{
+  "codename": "RobotoNumbersStopWatch",
+  "ttf_path": "\\assets\\Fonts\\Roboto\\Roboto-Thin.ttf",
+  "bin_path": "\\assets\\Fonts\\Roboto\\ui_font_RobotoNumbersStopWatch.bin",
+  "c_path": "\\assets\\Fonts\\Roboto\\ui_font_RobotoNumbersStopWatch.c",
+  "cfg_path": "\\assets\\Fonts\\Roboto\\ui_font_RobotoNumbersStopWatch.fcfg",
+  "size": 90,
+  "bpp": 4,
+  "letters": 0,
+  "ranges": [],
+  "symbols": "0123456789:",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

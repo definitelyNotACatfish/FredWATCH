@@ -1,0 +1,10 @@
+{
+    "useNTP": true,
+    "useGPS": true,
+    "syncIntervalSeconds": 86400,
+    "timezone": 1,
+    "useDaylightSavingTime": true,
+    "retryTimeSeconds": 86400,
+    "ntpAddress": "pool.ntp.org",
+    "timeoutSeconds": 20
+}

@@ -1,0 +1,5 @@
+{
+    "lockscreenTimeout": 2500,
+    "mainTimeout": 20000,
+    "enableDynamicFontColor": true
+}

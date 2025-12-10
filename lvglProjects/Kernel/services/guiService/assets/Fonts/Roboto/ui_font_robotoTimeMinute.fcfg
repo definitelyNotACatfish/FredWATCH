@@ -1,0 +1,14 @@
+{
+  "codename": "robotoTimeMinute",
+  "ttf_path": "\\assets\\Fonts\\Roboto\\Roboto-Bold.ttf",
+  "bin_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoTimeMinute.bin",
+  "c_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoTimeMinute.c",
+  "cfg_path": "\\assets\\Fonts\\Roboto\\ui_font_robotoTimeMinute.fcfg",
+  "size": 110,
+  "bpp": 4,
+  "letters": 0,
+  "ranges": [],
+  "symbols": "0123456789",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}
